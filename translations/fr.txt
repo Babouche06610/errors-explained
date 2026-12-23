@@ -1,0 +1,52 @@
+python/indentation-expected-block.md | Une ligne finie par `:` ouvre un bloc, et rien n'est décalé en dessous.
+python/module-not-found.md | Ce module n'est pas installé dans **le Python que tu utilises**.
+python/name-not-defined.md | Nom inconnu : faute de frappe, guillemets oubliés, ou définition placée trop bas.
+python/concatenate-str-int.md | `+` assemble du texte ou additionne des nombres, jamais les deux.
+python/nonetype-not-subscriptable.md | Tu as écrit `truc[...]`, mais `truc` vaut `None`.
+python/nonetype-no-attribute.md | Tu as écrit `truc.x`, mais `truc` vaut `None`.
+python/key-error.md | Cette clé n'existe pas dans le dictionnaire.
+python/list-index-out-of-range.md | Tu demandes une position qui n'existe pas dans la liste.
+python/unbound-local.md | Donner une valeur à une variable dans une fonction la rend locale à **toute** la fonction.
+python/invalid-literal-for-int.md | `int()` a reçu un texte qui n'est pas un nombre entier.
+python/too-many-values-to-unpack.md | Il y a plus de valeurs à droite que de noms à gauche.
+python/missing-self.md | Méthode appelée sur la classe au lieu d'un objet créé avec elle.
+python/recursion-error.md | Une fonction s'appelle elle-même sans jamais s'arrêter.
+python/json-expecting-value.md | Le texte à décoder n'est pas du JSON : souvent vide, ou une page d'erreur HTML.
+python/unicode-decode-error.md | Le fichier a été enregistré dans un encodage et lu dans un autre.
+javascript/cannot-read-properties-of-undefined.md | Tu as écrit `truc.x`, mais `truc` vaut `undefined`.
+javascript/is-not-a-function.md | Tu as mis `()` après quelque chose qui n'est pas une fonction.
+javascript/is-not-defined.md | Ce nom n'existe pas ici : faute de frappe, import oublié, ou variable d'un autre bloc.
+javascript/assignment-to-constant.md | On ne peut pas donner une nouvelle valeur à un `const`.
+javascript/before-initialization.md | La variable existe, mais la ligne qui la crée n'a pas encore été exécutée.
+javascript/unexpected-end-of-json.md | Le JSON s'arrête trop tôt, le plus souvent parce que le texte est vide.
+javascript/html-is-not-valid-json.md | Tu attendais du JSON et tu as reçu une page web.
+javascript/object-is-not-iterable.md | `for...of`, `...spread` et `[a, b] =` ont besoin d'une liste.
+javascript/require-is-not-defined.md | Le fichier est un module moderne, où `require` n'existe pas.
+javascript/import-outside-module.md | `import` utilisé dans un fichier à l'ancienne (CommonJS), qui ne connaît que `require`.
+javascript/await-only-in-async.md | `await` utilisé dans une fonction qui n'est pas marquée `async`.
+javascript/maximum-call-stack.md | Une fonction s'appelle elle-même sans jamais s'arrêter.
+luau/attempt-to-index-nil.md | La chose **avant** le point n'existe pas. L'erreur la plus courante sur Roblox.
+luau/attempt-to-call-nil.md | Tu as mis `()` après quelque chose qui n'existe pas.
+luau/arithmetic-on-nil.md | Un des deux côtés du calcul n'est pas un nombre.
+luau/concatenate-nil.md | `..` a reçu autre chose que du texte ou un nombre.
+luau/compare-number-string.md | Tu compares deux valeurs de types différents.
+luau/invalid-argument-table-expected.md | Mauvais type de valeur donné à une fonction de Luau.
+luau/readonly-table.md | La table est verrouillée par `table.freeze`, ou appartient à Luau.
+luau/expected-end.md | Un bloc a été ouvert et jamais refermé.
+rust/e0382-borrow-of-moved-value.md | La valeur a été donnée ailleurs : l'ancien nom n'est plus utilisable.
+rust/e0502-mutable-and-immutable.md | Tu modifies une chose alors qu'une référence vers elle sert encore.
+rust/e0308-mismatched-types.md | La valeur a un type et le code en avait promis un autre.
+rust/e0106-missing-lifetime.md | Rust ne sait pas de quel argument vient la référence renvoyée.
+rust/e0597-does-not-live-long-enough.md | Une référence vivrait plus longtemps que ce qu'elle désigne.
+rust/e0277-not-display.md | Il manque au type une capacité (un trait) dont le code a besoin.
+rust/unwrap-on-none.md | `unwrap()` promet qu'il y a une valeur, et il n'y en avait pas.
+rust/index-out-of-bounds.md | Tu demandes une position après la fin.
+git/not-a-git-repository.md | Le dossier où tu es n'est pas suivi par Git.
+git/src-refspec-does-not-match.md | Tu envoies une branche qui n'existe pas encore : rien n'a été commité.
+git/failed-to-push-some-refs.md | Le serveur a des commits que tu n'as pas.
+git/unrelated-histories.md | Les deux projets n'ont aucun commit en commun.
+git/local-changes-would-be-overwritten.md | Git devrait écraser un fichier modifié et pas encore commité.
+git/merge-conflict.md | Les deux côtés ont changé les mêmes lignes : à toi de choisir.
+git/remote-origin-already-exists.md | Le projet a déjà une adresse de serveur.
+git/pathspec-did-not-match.md | Git ne connaît ni branche ni fichier de ce nom.
+git/index-lock.md | Une autre commande Git tourne, ou a planté en laissant son verrou.

@@ -1,0 +1,25 @@
+name: Missing error
+description: An error message that should be explained here
+title: "Add: "
+labels: ["new error"]
+body:
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options: [Python, JavaScript, Luau (Roblox), Rust, Git, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: message
+    attributes:
+      label: The error message
+      description: Remove anything private, like names, paths or keys.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: code
+    attributes:
+      label: Code that causes it, if you have it
+      render: text

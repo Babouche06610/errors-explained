@@ -1,0 +1,23 @@
+name: Check every example
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "17 5 * * 1" # languages change their messages: look every Monday
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: |
+          curl -sSfL -o luau.zip https://github.com/luau-lang/luau/releases/latest/download/luau-ubuntu.zip
+          unzip -q luau.zip -d "$RUNNER_TEMP/luau"
+          LUAU="$RUNNER_TEMP/luau/luau" python3 tools/check.py --all
+      - run: python3 tools/build.py --check
+      - run: python3 -m unittest discover tools
