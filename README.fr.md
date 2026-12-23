@@ -119,4 +119,6 @@ Il manque une erreur ? [Dis-le-nous](https://github.com/Babouche06610/errors-exp
 
 ---
 
+**L'équipe BOX² Studio :** Babouche (fondateur, lead dev) · killian.maro (co-lead dev) · slimecarlate (CMO) · SirMacFrog (designer) · lilayo (administrateur)
+
 Fait par [BOX² Studio](https://github.com/Babouche06610) · [Discord](https://discord.gg/krqDb83zG6) · [Nous soutenir](https://buymeacoffee.com/box2studio) · Licence MIT
